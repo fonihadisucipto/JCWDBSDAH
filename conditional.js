@@ -89,3 +89,40 @@ if (examScore >= 90) {
 
 //OUTPUT
 console.log(printResult);
+
+/**
+ * SWITCH...CASE: pengkondisian yang ditujukan untuk memvalidasi kecocokan data
+ * Rumus penulisan:
+ * Switch (varibleOfValue) {
+ *    case "A";
+ *    // taskcode A
+ *    break;
+ *    case "B";
+ *    // taskcode B
+ *    break;
+ *    case "C";
+ *    // taskcode C
+ *    break;
+ *    default:
+ *    // taskcode default
+ * }
+ *
+ */
+
+let job = "s";
+
+switch (job) {
+  case "Doctor":
+    console.log("Placement at Hospital");
+    break;
+  case "Employee":
+    console.log("Placement at Office");
+    break;
+  case "Programmer":
+    console.log("Placement at Anywhere");
+    break;
+  default:
+    console.log("I dont know");
+}
+
+// menggunakan switch cocok digunakan untuk mencari data yang equivalen, jika pencocokannya banyak
