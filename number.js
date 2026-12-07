@@ -58,10 +58,10 @@ let price = 5240;
 console.log(price.toString())
 console.log(price.toLocaleString("id-ID"))
 console.log(
-price.toLocaleString("id-ID",{
+price.toLocaleString("id-ID"),{
   style: "currency",
   currency: "IDR",
   maximumFractionDigits: 0;
 }
 
-);
+)
