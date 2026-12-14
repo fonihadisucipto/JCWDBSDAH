@@ -126,3 +126,4 @@ switch (job) {
 }
 
 // menggunakan switch cocok digunakan untuk mencari data yang equivalen, jika pencocokannya banyak
+
