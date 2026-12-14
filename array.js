@@ -80,3 +80,19 @@ for (let index = 0; index < age.length; index++) {
   }
 }
 console.log(verified);
+
+//Akses data array tingkat lanjutan
+//Akses data array dengan didefinisikan sebagai variable disebut array destructure
+//Ini terjadi ketika data array memiliki tipe berbeda-beda dalam satu kumpulan dan datanya tidak banyak
+//tetapi konteks datanya berkaitan
+/**
+ * Rumus penulisannya
+ * keywordVariable [namaVariable1, namaVariable2...] = dataArraySumbernya
+ *
+ *
+ */
+//const produkBuahB = ["Apple", 20, 14000];
+//const produkBuahB: any[] = ["Apple", 20, 14000];
+//const [namaBuahB, stockBuahB, hargaBuahB] = produkBuahB;
+//console.log(produkBuahB[0]);
+//console.log(namaBuahB);

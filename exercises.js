@@ -101,3 +101,85 @@ if (valBil >= 30) {
 } else {
   console.log(`Keep Going!, your point: ${valBil}`);
 }
+//karakter js scrit berdasarkan index
+
+/**
+ * 
+ * Exercise 2: Exam Score Summary
+Deskripsi Soal
+Write a code that receives an array of exam scores and prints a summary:
+Average score (rounded with Math.round).
+Highest and lowest score (find them with a loop, do not use Math.max or Math.min).
+Number of students who passed (score ≥ 60) and failed (score < 60).
+Contoh Kasus Uji (Examples)
+Example 1: [80, 45, 90, 60, 75]
+Average: 70
+Highest: 90, Lowest: 45
+Passed: 4, Failed: 1
+Example 2: [100, 55, 58]
+Average: 71
+Highest: 100, Lowest: 55
+Passed: 1, Failed: 2
+
+ */
+
+// mencari nilai rata-rata (Average)
+const scoring = [80, 45, 90, 60, 75];
+
+let totalArray = 0;
+
+for (let x = 0; x < scoring.length; x++) {
+  totalArray += scoring[x];
+}
+
+let conLog = totalArray / scoring.length;
+console.log(conLog);
+
+// mencari nilai min dan max melalui for off (efesien code)
+
+const countOFF = [80, 45, 90, 60, 75];
+let varMAX = countOFF[0];
+let varMIN = countOFF[0];
+
+for (const indexing of countOFF) {
+  console.log(indexing);
+  if (indexing > varMAX) {
+    varMAX = indexing;
+  } else {
+    varMIN = indexing;
+  }
+}
+console.log(varMAX);
+console.log(varMIN);
+
+// mencari nilai min dan max melalui for nested by:fonihadi
+const countVAL = [80, 45, 90, 60, 75];
+let addMAX = countVAL[0];
+let addMIN = countVAL[0];
+for (let b = 0; b < countVAL.length; b++) {
+  console.log(countVAL[b]);
+  for (let c = 0; c < countVAL.length; c++) {
+    console.log(countVAL[c]);
+    if (countVAL[b] > countVAL[c] && countVAL[b] > addMAX) {
+      addMAX = countVAL[b];
+    } else if (countVAL[b] < countVAL[c] && countVAL[b] < addMIN) {
+      addMIN = countVAL[b];
+    }
+  }
+}
+console.log(addMAX);
+console.log(addMIN);
+
+const conVALID = [80, 45, 90, 60, 75];
+let varPASS = 0;
+let varFAIL = 0;
+
+for (const inDEX of conVALID) {
+  if (inDEX > conLog) {
+    varPASS += 1;
+  } else {
+    varFAIL += 1;
+  }
+}
+console.log(`Passed : ${varPASS}`);
+console.log(`Failled : ${varFAIL}`);
